@@ -2,28 +2,17 @@
 <html>
 <head>
     <meta charset="utf-8">
-    <meta name="robots" content="noindex,nofollow">
+    <!-- <meta name="robots" content="noindex,nofollow"> -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>anitejb.dev</title>
-    
+
     <style>
         body {
             background-color: black;
-            color: lime;
+            color: white;
             font-family: "Courier New", Courier, monospace;
             font-size: 18px;
-        }
-        h2 {
-            color: yellow;
-            text-shadow: 2px 2px red;
-        }
-        marquee {
-            font-size: 26px;
-        }
-        img {
-            border: 5px solid purple;
-            border-radius: 50%;
-            width: 150px;
+            padding: 20px;
         }
         a {
             color: cyan;
@@ -33,12 +22,6 @@
             text-decoration: underline;
             color: magenta;
         }
-        .content {
-            margin: 20px;
-            border: 3px dashed orange;
-            padding: 10px;
-            background-color: rgba(0, 0, 0, 0.8);
-        }
         .footer {
             margin-top: 20px;
             font-size: 14px;
@@ -46,7 +29,6 @@
         }
         .section {
             text-align: left;
-            padding: 10px 40px 0px;
         }
         .pronunciation {
             color: white;
@@ -60,36 +42,51 @@
         .pronunciation-line {
             font-size: 0.8em;
         }
+        ul {
+            padding-left: 0;
+            list-style: none;
+        }
+        .about li {
+            margin-bottom: 12px;
+        }
+        .about .label {
+            display: block;
+            font-weight: bold;
+        }
     </style>
 </head>
 <body>
-    <h2><marquee behavior="scroll" direction="left" scrollamount="10">WELCOME TO MY COOL WEBSITE</marquee></h2>
-    <center>
-        <div class="content">
-            <p>
-                <span class="hi-line">hi! 👋 my name is <span class="pronunciation">anitej</span></span><br/>
-                <span class="pronunciation-line">(pronounced <span class="pronunciation">ɑːˌniːˈtedʒ</span> or <span class="pronunciation">ʌˌniːˈθeɪdʒ</span>)</span>
-            </p>
-        </div>
-        <div class="section">
-            <h3>about me</h3>
-            <ul>
-                <li>📍 new york, ny</li>
-                <li>🔬 currently working on software for federal healthcare research at palantir technologies (opinions are my own)</li>
-                <li>💡 interests (in no particular order): linguistics, security, research, a cappella, amateur videography/photography, scuba diving, rock climbing, mixology, supper clubs (although I'm not very good at any of these yet)</li>
-            </ul>
-        </div>
-        <div class="section">
-            <h3>quick links</h3>
-            <ul>
-                <li><a href="https://github.com/anitejb">github</a></li>
-                <li><a href="https://linkedin.com/in/anitejb">linkedin</a></li>
-                <li><a href="https://open.spotify.com/user/beyak4oanpa6cl0x0ic4q1qze">spotify</a></li>
-            </ul>
-        </div>
-        <div class="footer">
-            <p>All rights reserved.</p>
-        </div>
-    </center>
+    <!-- <h2><marquee behavior="scroll" direction="left" scrollamount="10">WELCOME TO MY COOL CORNER OF THE INTERNET</marquee></h2> -->
+    <p>
+        <span class="hi-line">hi! 👋 my name is <span class="pronunciation">anitej biradar</span></span><br/>
+        <span class="pronunciation-line">pronounced <span class="pronunciation">ɑːˌniːˈtedʒ</span> or <span class="pronunciation">ʌˌniːˈθeɪdʒ</span></span>
+    </p>
+    <div class="section">
+        <hr>
+        <p>🫶 opinions are my own</p>
+        <hr>
+        <ul class="about">
+            <li><span class="label">📍 currently</span>wandering in southeast asia</li>
+            <li><span class="label">⌛️ previously</span>- engineering and product (agents), enterprise deployment, strategy, reliability, culture @ <a href="https://elevenlabs.io/">elevenlabs</a>
+                <br/>- federal healthcare (secure large-scale data enclaves for covid research) @ <a href="https://www.palantir.com/offerings/federal-health/">palantir technologies</a>
+                <br/>- statistics/data science (master's), computer science and cognitive science (bachelor's) @ <a href="https://rutgers.edu/">rutgers university</a>
+            </li>
+            <li><span class="label">🎯 interests</span>public sector (fed/sled), education, community, healthcare, physical infrastructure, research, security</li>
+            <li><span class="label">🎨 hobbies</span>live music, techno, scuba, climbing, mixology, hosting, videography and photography, linguistics, storytelling</li>
+            <li><span class="label">🗽 home</span>new york, ny</li>
+        </ul>
+    </div>
+    <div class="section">
+        <hr>
+        <ul>
+            <li><a href="https://linkedin.com/in/anitejb">linkedin</a></li>
+            <li><a href="https://x.com/anitejb_">x</a></li>
+            <!-- <li><a href="https://github.com/anitejb">github</a></li> -->
+            <!-- <li><a href="https://open.spotify.com/user/beyak4oanpa6cl0x0ic4q1qze">spotify</a></li> -->
+        </ul>
+    </div>
+    <div class="footer">
+        <p>all rights reserved. updated dec 2026.</p>
+    </div>
 </body>
 </html>
